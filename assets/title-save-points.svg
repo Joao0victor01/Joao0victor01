@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="50" viewBox="0 0 1000 50">
+<defs><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6cf"/><stop offset=".55" stop-color="#ffd76a"/><stop offset="1" stop-color="#c08a12"/></linearGradient>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#ffd76a" stop-opacity="0"/><stop offset="1" stop-color="#ffd76a"/></linearGradient>
+<linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#ffd76a"/><stop offset="1" stop-color="#ffd76a" stop-opacity="0"/></linearGradient></defs>
+<line x1="220" y1="25" x2="370" y2="25" stroke="url(#l)" stroke-width="2"/><line x1="630" y1="25" x2="780" y2="25" stroke="url(#r)" stroke-width="2"/>
+<polygon points="380,25 386,19 392,25 386,31" fill="#7fdcff"/><polygon points="608,25 614,19 620,25 614,31" fill="#7fdcff"/>
+<text x="500" y="33" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" letter-spacing="6" fill="url(#gold)">SAVE POINTS</text>
+</svg>

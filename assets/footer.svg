@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3f99"/><stop offset="1" stop-color="#02051a"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6cf"/><stop offset="1" stop-color="#c08a12"/></linearGradient></defs>
+<style>.a{animation:a 6s ease-in-out infinite}.b{animation:a 6s ease-in-out infinite;animation-delay:3s;opacity:0}@keyframes a{0%,45%{opacity:1}50%,95%{opacity:0}100%{opacity:1}}
+.cur{animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:0}}</style>
+<rect width="1000" height="150" fill="url(#sky)"/>
+<text x="500" y="70" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="30" letter-spacing="5" fill="url(#gold)" class="a">THANKS FOR VISITING</text>
+<text x="500" y="70" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="30" letter-spacing="5" fill="url(#gold)" class="b">YOUR JOURNEY CONTINUES...</text>
+<text x="440" y="112" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="16" fill="#fff" class="cur">▶</text><text x="465" y="112" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="16" fill="#fff" letter-spacing="3">CONTINUE</text>
+</svg>

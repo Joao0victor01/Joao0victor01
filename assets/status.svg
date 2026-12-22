@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="290" viewBox="0 0 1000 290" font-family="Verdana, 'DejaVu Sans', sans-serif">
+<defs><linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3256c9"/><stop offset="1" stop-color="#0a1766"/></linearGradient>
+<linearGradient id="hp" x1="0" x2="1"><stop offset="0" stop-color="#3ee07a"/><stop offset="1" stop-color="#b6ff8a"/></linearGradient>
+<linearGradient id="mp" x1="0" x2="1"><stop offset="0" stop-color="#3fa9ff"/><stop offset="1" stop-color="#9fe4ff"/></linearGradient>
+<linearGradient id="xp" x1="0" x2="1"><stop offset="0" stop-color="#c08a12"/><stop offset="1" stop-color="#ffe9a0"/></linearGradient>
+<linearGradient id="cry" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8fbff"/><stop offset=".5" stop-color="#6fd3ff"/><stop offset="1" stop-color="#2a5bd7"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#7fdcff" stop-opacity=".55"/><stop offset="1" stop-color="#7fdcff" stop-opacity="0"/></radialGradient>
+</defs><style>
+.t{fill:#fff;font-size:17px}.l{fill:#9fc0ff;font-size:14px;letter-spacing:2px}.v{fill:#fff;font-size:17px}
+.cur{animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:0}}
+.bar{transform-box:fill-box;transform-origin:left;animation:fill 2.2s ease-out both}@keyframes fill{from{transform:scaleX(0)}}
+.exp{transform-box:fill-box;transform-origin:left;animation:exp 6s ease-in-out infinite}@keyframes exp{0%{transform:scaleX(.05)}80%,100%{transform:scaleX(1)}}
+.lv{animation:lv 6s infinite}@keyframes lv{0%,78%{opacity:0}82%,96%{opacity:1}100%{opacity:0}}
+.gl{animation:pu 3s ease-in-out infinite}@keyframes pu{0%,100%{opacity:.5}50%{opacity:1}}
+.fl{animation:fl 3s ease-in-out infinite}@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+</style>
+<rect x="10" y="50" width="980" height="230" rx="10" fill="url(#win)" stroke="#fff" stroke-width="4"/><rect x="16" y="56" width="968" height="218" rx="6" fill="none" stroke="#8fa6ee" stroke-opacity=".6"/><rect x="10" y="6" width="170" height="40" rx="10" fill="url(#win)" stroke="#fff" stroke-width="4"/><rect x="16" y="12" width="158" height="28" rx="6" fill="none" stroke="#8fa6ee" stroke-opacity=".6"/><text x="95.0" y="32" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#ffd76a" letter-spacing="3">STATUS</text>
+<text x="50" y="104" class="cur" fill="#fff" font-size="16">▶</text>
+<text x="74" y="105" font-size="24" font-weight="bold" fill="#fff" letter-spacing="2">JOÃO</text>
+<text x="208" y="105" class="l">LV</text><text x="238" y="105" class="v" font-size="22" fill="#ffd76a">99</text>
+<text x="50" y="142" class="l">JOB</text><text x="190" y="142" class="t">Full-Stack Developer</text>
+<text x="50" y="172" class="l">HOME</text><text x="190" y="172" class="t">Ceará, Brazil</text>
+<text x="50" y="202" class="l">WEAPON</text><text x="190" y="202" class="t">Mechanical Keyboard +3</text>
+<text x="50" y="232" class="l">ACCESSORY</text><text x="190" y="232" class="t">Infinite Coffee</text>
+<text x="560" y="100" class="l">HP</text><text x="950" y="100" class="v" text-anchor="end">9999 / 9999</text>
+<rect x="560" y="108" width="390" height="8" rx="4" fill="#020a3a" stroke="#6d84d6"/><rect class="bar" style="animation-delay:0s" x="561" y="109" width="388" height="6" rx="3" fill="url(#hp)"/>
+<text x="560" y="150" class="l">MP</text><text x="950" y="150" class="v" text-anchor="end">999 / 999</text>
+<rect x="560" y="158" width="390" height="8" rx="4" fill="#020a3a" stroke="#6d84d6"/><rect class="bar" style="animation-delay:0.4s" x="561" y="159" width="388" height="6" rx="3" fill="url(#mp)"/>
+<text x="560" y="200" class="l">EXP</text><text x="950" y="200" class="v" text-anchor="end" font-size="14">NEXT LV: 1 COMMIT</text>
+<rect x="560" y="208" width="390" height="8" rx="4" fill="#020a3a" stroke="#6d84d6"/><rect class="exp" x="561" y="209" width="388" height="6" rx="3" fill="url(#xp)"/>
+<text x="755" y="248" text-anchor="middle" class="lv" fill="#ffd76a" font-size="18" font-weight="bold" letter-spacing="4">LEVEL UP!</text>
+</svg>

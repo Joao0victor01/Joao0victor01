@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="30" viewBox="0 0 1000 30">
+<defs><linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#ffd76a" stop-opacity="0"/><stop offset=".5" stop-color="#ffd76a"/><stop offset="1" stop-color="#ffd76a" stop-opacity="0"/></linearGradient></defs>
+<style>.p{animation:p 3s ease-in-out infinite;transform-origin:500px 15px}@keyframes p{0%,100%{opacity:.6;transform:scale(1)}50%{opacity:1;transform:scale(1.25)}}</style>
+<line x1="100" y1="15" x2="900" y2="15" stroke="url(#d)" stroke-width="2"/>
+<polygon points="440,15 446,11 452,15 446,19" fill="#ffd76a" opacity=".7"/><polygon points="548,15 554,11 560,15 554,19" fill="#ffd76a" opacity=".7"/>
+<polygon class="p" points="500,4 510,15 500,26 490,15" fill="#7fdcff" stroke="#e8fbff"/></svg>

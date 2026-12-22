@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="Verdana, 'DejaVu Sans', sans-serif">
+<defs><linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3256c9"/><stop offset="1" stop-color="#0a1766"/></linearGradient></defs><style>
+.t{fill:#fff;font-size:17px}.l{fill:#9fc0ff;font-size:14px;letter-spacing:2px}.v{fill:#fff;font-size:17px}
+.cur{animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:0}}
+.bar{transform-box:fill-box;transform-origin:left;animation:fill 2.2s ease-out both}@keyframes fill{from{transform:scaleX(0)}}
+.exp{transform-box:fill-box;transform-origin:left;animation:exp 6s ease-in-out infinite}@keyframes exp{0%{transform:scaleX(.05)}80%,100%{transform:scaleX(1)}}
+.lv{animation:lv 6s infinite}@keyframes lv{0%,78%{opacity:0}82%,96%{opacity:1}100%{opacity:0}}
+.gl{animation:pu 3s ease-in-out infinite}@keyframes pu{0%,100%{opacity:.5}50%{opacity:1}}
+.fl{animation:fl 3s ease-in-out infinite}@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+</style>
+<rect x="10" y="50" width="980" height="240" rx="10" fill="url(#win)" stroke="#fff" stroke-width="4"/><rect x="16" y="56" width="968" height="228" rx="6" fill="none" stroke="#8fa6ee" stroke-opacity=".6"/><rect x="10" y="6" width="190" height="40" rx="10" fill="url(#win)" stroke="#fff" stroke-width="4"/><rect x="16" y="12" width="178" height="28" rx="6" fill="none" stroke="#8fa6ee" stroke-opacity=".6"/><text x="105.0" y="32" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" fill="#ffd76a" letter-spacing="3">ABILITIES</text>
+<text x="70" y="80" class="l">SKILL</text><text x="255" y="80" class="l">ELEMENT</text><text x="450" y="80" class="l" text-anchor="end">COST</text><text x="540" y="80" class="l">SKILL</text><text x="725" y="80" class="l">ELEMENT</text><text x="920" y="80" class="l" text-anchor="end">COST</text>
+<line x1="40" y1="90" x2="960" y2="90" stroke="#8fa6ee" stroke-opacity=".5"/>
+<g><polygon points="50,104 57,111 50,118 43,111" fill="#f7df1e" stroke="#fff" stroke-width="1"/>
+<text x="70" y="117" class="t" font-weight="bold">JavaScript</text><text x="255" y="117" class="l">Lightning</text>
+<text x="450" y="117" class="v" text-anchor="end"><tspan class="l">MP </tspan>12</text></g><g><polygon points="520,104 527,111 520,118 513,111" fill="#4b8bbe" stroke="#fff" stroke-width="1"/>
+<text x="540" y="117" class="t" font-weight="bold">Python</text><text x="725" y="117" class="l">Water</text>
+<text x="920" y="117" class="v" text-anchor="end"><tspan class="l">MP </tspan>15</text></g><g><polygon points="50,148 57,155 50,162 43,155" fill="#61dafb" stroke="#fff" stroke-width="1"/>
+<text x="70" y="161" class="t" font-weight="bold">React</text><text x="255" y="161" class="l">Wind</text>
+<text x="450" y="161" class="v" text-anchor="end"><tspan class="l">MP </tspan>20</text></g><g><polygon points="520,148 527,155 520,162 513,155" fill="#61dafb" stroke="#fff" stroke-width="1"/>
+<text x="540" y="161" class="t" font-weight="bold">React Native</text><text x="725" y="161" class="l">Wind II</text>
+<text x="920" y="161" class="v" text-anchor="end"><tspan class="l">MP </tspan>24</text></g><g><polygon points="50,192 57,199 50,206 43,199" fill="#5fa04e" stroke="#fff" stroke-width="1"/>
+<text x="70" y="205" class="t" font-weight="bold">Node.js</text><text x="255" y="205" class="l">Earth</text>
+<text x="450" y="205" class="v" text-anchor="end"><tspan class="l">MP </tspan>18</text></g><g><polygon points="520,192 527,199 520,206 513,199" fill="#e0234e" stroke="#fff" stroke-width="1"/>
+<text x="540" y="205" class="t" font-weight="bold">NestJS</text><text x="725" y="205" class="l">Fire</text>
+<text x="920" y="205" class="v" text-anchor="end"><tspan class="l">MP </tspan>22</text></g><g><polygon points="50,236 57,243 50,250 43,243" fill="#cc342d" stroke="#fff" stroke-width="1"/>
+<text x="70" y="249" class="t" font-weight="bold">Ruby</text><text x="255" y="249" class="l">Fire II</text>
+<text x="450" y="249" class="v" text-anchor="end"><tspan class="l">MP </tspan>16</text></g><g class="cur"><polygon points="520,236 527,243 520,250 513,243" fill="#888" stroke="#fff" stroke-width="1"/>
+<text x="540" y="249" class="t" font-weight="bold">???</text><text x="725" y="249" class="l">Learning...</text>
+<text x="920" y="249" class="v" text-anchor="end"><tspan class="l">MP </tspan>99</text></g>
+<line x1="500" y1="98" x2="500" y2="270" stroke="#8fa6ee" stroke-opacity=".3"/>
+</svg>
